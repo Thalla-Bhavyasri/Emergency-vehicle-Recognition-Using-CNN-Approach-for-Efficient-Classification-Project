@@ -1,0 +1,2 @@
+# Emergency-vehicle-Recognition-Using-CNN-Approach-for-Efficient-Classification-Project
+Developed an AI-based system using Python, CNN, and Xception to classify emergency and non-emergency vehicles. Applied transfer learning, RMSprop optimization, and image augmentation to improve classification. Integrated the model with Flask for image/video-based detection and emergency alerts to support intelligent traffic management.
